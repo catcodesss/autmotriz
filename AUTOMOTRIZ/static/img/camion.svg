@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Camion de carga de perfil">
+  <defs>
+    <linearGradient id="camCabina" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="60%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+    <linearGradient id="camFurgon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f4f5"/>
+      <stop offset="100%" stop-color="#a1a1aa"/>
+    </linearGradient>
+    <radialGradient id="camPiso" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="320" cy="256" rx="278" ry="22" fill="url(#camPiso)"/>
+
+  <!-- furgon -->
+  <rect x="212" y="48" width="384" height="158" rx="10" fill="url(#camFurgon)"/>
+  <g stroke="#71717a" stroke-width="3" opacity=".55">
+    <path d="M252 52v150M292 52v150M332 52v150M372 52v150M412 52v150M452 52v150M492 52v150M532 52v150M572 52v150"/>
+  </g>
+  <rect x="212" y="48" width="384" height="16" rx="8" fill="#3f3f46" opacity=".5"/>
+  <rect x="212" y="190" width="384" height="16" fill="#3f3f46" opacity=".45"/>
+
+  <!-- cabina -->
+  <path d="M44 206c-9 0-16-8-16-17V132c0-9 5-17 13-21l38-19 26-38c5-8 14-12 23-12h84v164z"
+        fill="url(#camCabina)"/>
+  <path d="M28 174h184v32H44c-9 0-16-8-16-17z" fill="#000" opacity=".16"/>
+
+  <!-- parabrisas -->
+  <path d="M96 96l22-32c4-6 11-10 18-10h56v52H100c-4 0-6-6-4-10z" fill="#e2e8f0" opacity=".9"/>
+  <rect x="60" y="120" width="34" height="26" rx="5" fill="#e2e8f0" opacity=".8"/>
+
+  <!-- detalles cabina -->
+  <rect x="140" y="150" width="40" height="10" rx="5" fill="#1c1917" opacity=".5"/>
+  <path d="M30 138h30v26H36c-5 0-8-4-7-9z" fill="#fde68a"/>
+  <rect x="28" y="182" width="70" height="14" rx="6" fill="#27272a"/>
+
+  <!-- ruedas -->
+  <path d="M74 206a52 52 0 0 1 104 0z" fill="#0c0a09"/>
+  <path d="M362 206a52 52 0 0 1 104 0z" fill="#0c0a09"/>
+  <path d="M470 206a52 52 0 0 1 104 0z" fill="#0c0a09"/>
+  <g fill="#111">
+    <circle cx="126" cy="206" r="48"/>
+    <circle cx="414" cy="206" r="48"/>
+    <circle cx="522" cy="206" r="48"/>
+  </g>
+  <g fill="#d4d4d8">
+    <circle cx="126" cy="206" r="24"/>
+    <circle cx="414" cy="206" r="24"/>
+    <circle cx="522" cy="206" r="24"/>
+  </g>
+  <g fill="#52525b">
+    <circle cx="126" cy="206" r="8"/>
+    <circle cx="414" cy="206" r="8"/>
+    <circle cx="522" cy="206" r="8"/>
+  </g>
+</svg>

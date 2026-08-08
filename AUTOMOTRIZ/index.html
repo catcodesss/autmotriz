@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Don Carlos — Mecánica Automotriz | Óvalo de Zapallal, Lima</title>
+<meta name="description" content="Taller de mecánica automotriz en el Óvalo de Zapallal, Puente Piedra. Mecánica general, planchado, electricidad, scanner y auxilio mecánico 24/7 para todo tipo de vehículo.">
+<link rel="icon" href="static/img/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+<a class="salta-al-contenido" href="#inicio">Saltar al contenido</a>
+
+<!-- ══════════ BARRA SUPERIOR ══════════ -->
+<div class="barra-superior">
+  <div class="contenedor barra-superior__fila">
+    <span class="barra-superior__item">📍 Óvalo de Zapallal, Puente Piedra — Lima</span>
+    <span class="barra-superior__item barra-superior__item--horario" id="estadoHorario">Consultando horario…</span>
+    <a class="barra-superior__item barra-superior__auxilio" href="tel:+51942118900">🚨 Auxilio 24/7: 942 118 900</a>
+  </div>
+</div>
+
+<!-- ══════════ NAVEGACIÓN ══════════ -->
+<header class="nav" id="nav">
+  <div class="contenedor nav__fila">
+    <a class="marca" href="#inicio">
+      <img class="marca__logo" src="static/img/logo.svg" alt="">
+      <span class="marca__texto">
+        <strong>Don Carlos</strong>
+        <small>Mecánica Automotriz</small>
+      </span>
+    </a>
+
+    <nav class="nav__menu" id="navMenu" aria-label="Principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#conocenos">Conócenos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#precios">Precios</a>
+      <a href="#vehiculos">Vehículos</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#consulta">Consulta</a>
+      <a href="#contacto">Contáctanos</a>
+      <a class="btn btn--auxilio nav__cta" href="#auxilio">Auxilio mecánico</a>
+    </nav>
+
+    <button class="nav__hamburguesa" id="btnMenu" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="progreso" id="progreso" aria-hidden="true"></div>
+</header>
+
+<main>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero" id="inicio">
+  <div class="hero__fondo" aria-hidden="true">
+    <span class="hero__brillo hero__brillo--1"></span>
+    <span class="hero__brillo hero__brillo--2"></span>
+    <span class="hero__rejilla"></span>
+  </div>
+
+  <div class="contenedor hero__grid">
+    <div class="hero__texto">
+      <span class="etiqueta">Desde 1998 en el Óvalo de Zapallal</span>
+      <h1>Tu carro en manos<br><em>que sí saben</em>.</h1>
+      <p class="hero__bajada">
+        Mecánica general, electricidad, scanner, suspensión y planchado para
+        <strong>todo tipo de vehículo</strong>: autos, camionetas, SUV, taxis, combis y camiones ligeros.
+        Diagnóstico honesto, presupuesto por escrito y garantía en cada trabajo.
+      </p>
+
+      <div class="hero__acciones">
+        <a class="btn btn--primario btn--grande" href="#consulta">Realiza tu consulta</a>
+        <a class="btn btn--fantasma btn--grande" href="#precios">Ver lista de precios</a>
+      </div>
+
+      <ul class="hero__sellos">
+        <li>✔ Presupuesto sin costo</li>
+        <li>✔ Garantía 6 meses / 10 000 km</li>
+        <li>✔ Repuestos originales y alternos</li>
+      </ul>
+    </div>
+
+    <div class="hero__arte">
+      <figure class="hero__foto">
+        <img src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&fit=crop&w=900&q=80"
+             alt="Mecánico de Don Carlos trabajando sobre el motor de un vehículo"
+             onerror="this.src='static/img/sedan.svg';this.classList.add('es-respaldo')">
+        <span class="hero__velo" aria-hidden="true"></span>
+      </figure>
+      <div class="hero__tarjeta hero__tarjeta--1">
+        <strong>+18 000</strong>
+        <span>vehículos atendidos</span>
+      </div>
+      <div class="hero__tarjeta hero__tarjeta--2">
+        <strong>45 min</strong>
+        <span>cambio de aceite promedio</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="contenedor">
+    <div class="cifras" id="cifras">
+      <div class="cifra"><strong data-contador="27">0</strong><span>años de experiencia</span></div>
+      <div class="cifra"><strong data-contador="18000" data-sufijo="+">0</strong><span>vehículos atendidos</span></div>
+      <div class="cifra"><strong data-contador="12">0</strong><span>mecánicos certificados</span></div>
+      <div class="cifra"><strong data-contador="24" data-sufijo="/7">0</strong><span>auxilio en carretera</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CONÓCENOS ══════════ -->
+<section class="seccion" id="conocenos">
+  <div class="contenedor">
+    <header class="seccion__cabecera">
+      <span class="etiqueta">Conócenos</span>
+      <h2>Un taller de barrio con estándar de concesionario</h2>
+      <p class="seccion__bajada">
+        Don Carlos nació en 1998 como un pequeño servicio de mecánica al pie del Óvalo de Zapallal.
+        Hoy somos un taller de tres bahías con elevadores, scanner multimarca y banco de suspensión —
+        pero seguimos atendiendo igual: explicándote qué le pasa a tu carro antes de tocarlo.
+      </p>
+    </header>
+
+    <div class="conocenos__grid">
+      <figure class="conocenos__foto">
+        <img src="https://images.unsplash.com/photo-1596986952526-3be237187071?auto=format&fit=crop&w=1100&q=80"
+             alt="Interior del taller: varios vehículos sobre elevadores de dos postes" loading="lazy" decoding="async"
+             onerror="this.src='static/img/taller.svg';this.classList.add('es-respaldo')">
+        <figcaption>Nuestras bahías — elevadores de dos postes de 4 toneladas</figcaption>
+      </figure>
+
+      <div class="conocenos__contenido">
+        <article class="valor">
+          <span class="valor__icono">🔍</span>
+          <div>
+            <h3>Diagnóstico antes que presupuesto</h3>
+            <p>Escaneamos, medimos y te mostramos la falla en el vehículo. Nunca cambiamos una pieza "por si acaso".</p>
+          </div>
+        </article>
+        <article class="valor">
+          <span class="valor__icono">🧾</span>
+          <div>
+            <h3>Precio cerrado por escrito</h3>
+            <p>Recibes el detalle de mano de obra y repuestos antes de autorizar. Si aparece algo más, te llamamos.</p>
+          </div>
+        </article>
+        <article class="valor">
+          <span class="valor__icono">🛡️</span>
+          <div>
+            <h3>Garantía real</h3>
+            <p>Seis meses o 10 000 km en mano de obra, lo que ocurra primero. Con boleta y hoja de servicio.</p>
+          </div>
+        </article>
+        <article class="valor">
+          <span class="valor__icono">📷</span>
+          <div>
+            <h3>Reporte con fotos por WhatsApp</h3>
+            <p>Te enviamos el antes y el después de cada trabajo, con las piezas retiradas a la vista.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="linea-tiempo">
+      <div class="hito"><strong>1998</strong><span>Don Carlos Quispe abre un taller de dos puestos frente al óvalo.</span></div>
+      <div class="hito"><strong>2007</strong><span>Primer elevador y línea de mecánica pesada ligera.</span></div>
+      <div class="hito"><strong>2015</strong><span>Scanner multimarca y área de electricidad automotriz.</span></div>
+      <div class="hito"><strong>2021</strong><span>Servicio de auxilio mecánico 24/7 en Lima Norte.</span></div>
+      <div class="hito"><strong>Hoy</strong><span>Tres bahías, 12 técnicos y atención de lunes a domingo.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ SERVICIOS ══════════ -->
+<section class="seccion seccion--alterna" id="servicios">
+  <div class="contenedor">
+    <header class="seccion__cabecera">
+      <span class="etiqueta">Servicios</span>
+      <h2>Hacemos de todo, para todo carro</h2>
+      <p class="seccion__bajada">Nacionales, importados, a gasolina, GLP, GNV o diésel. Si tiene ruedas, entra al taller.</p>
+    </header>
+
+    <div class="servicios__grid" id="serviciosGrid"><!-- se llena desde main.js --></div>
+  </div>
+</section>
+
+<!-- ══════════ PRECIOS ══════════ -->
+<section class="seccion" id="precios">
+  <div class="contenedor">
+    <header class="seccion__cabecera">
+      <span class="etiqueta">Lista de precios</span>
+      <h2>Precios claros, sin sorpresas</h2>
+      <p class="seccion__bajada">
+        Referenciales en soles (S/), incluyen mano de obra. Los repuestos se cotizan aparte y siempre
+        con tu autorización. Marca los servicios que te interesan y arma tu consulta con un clic.
+      </p>
+    </header>
+
+    <div class="precios__controles">
+      <div class="filtros" id="filtrosPrecios" role="tablist" aria-label="Categorías de servicio"></div>
+      <label class="buscador">
+        <span class="buscador__icono" aria-hidden="true">🔎</span>
+        <input type="search" id="buscadorPrecios" placeholder="Buscar servicio (ej. frenos, aceite, scanner)…" aria-label="Buscar servicio">
+      </label>
+    </div>
+
+    <div class="tabla-envoltura">
+      <table class="tabla-precios">
+        <caption class="sr-solo">Lista de precios de servicios del taller Don Carlos</caption>
+        <thead>
+          <tr>
+            <th scope="col">Servicio</th>
+            <th scope="col">Categoría</th>
+            <th scope="col">Duración</th>
+            <th scope="col" class="num">Desde (S/)</th>
+            <th scope="col" class="num">Hasta (S/)</th>
+            <th scope="col"><span class="sr-solo">Agregar a la consulta</span></th>
+          </tr>
+        </thead>
+        <tbody id="cuerpoPrecios"></tbody>
+      </table>
+      <p class="tabla-vacia" id="tablaVacia" hidden>No encontramos ese servicio. Escríbenos y lo cotizamos igual.</p>
+    </div>
+
+    <p class="nota">
+      * Los rangos varían según cilindrada, marca y estado del vehículo. Camionetas, SUV y camiones ligeros
+      pueden tener un recargo de 15 % a 30 %. Cotización exacta al ver el carro, sin costo.
+    </p>
+  </div>
+</section>
+
+<!-- ══════════ VEHÍCULOS ══════════ -->
+<section class="seccion seccion--alterna" id="vehiculos">
+  <div class="contenedor">
+    <header class="seccion__cabecera">
+      <span class="etiqueta">Vehículos y equipo</span>
+      <h2>Atendemos todo tipo de vehículo</h2>
+      <p class="seccion__bajada">Desde el hatchback de ciudad hasta el camión de reparto. Estos son los equipos y unidades que verás en el taller.</p>
+    </header>
+
+    <div class="galeria">
+      <figure class="galeria__pieza">
+        <img src="https://images.unsplash.com/photo-1571561944842-542037875b50?auto=format&fit=crop&w=800&q=80"
+             alt="Auto hatchback rojo" loading="lazy" decoding="async"
+             onerror="this.src='static/img/sedan.svg';this.classList.add('es-respaldo')">
+        <figcaption>
+          <h3>Autos y hatchbacks</h3>
+          <p>Toyota, Kia, Hyundai, Chevrolet, Nissan, Suzuki, VW y más. Mantenimiento periódico y mecánica general.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="galeria__pieza">
+        <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80"
+             alt="Camioneta SUV blanca en camino de tierra" loading="lazy" decoding="async"
+             onerror="this.src='static/img/camioneta.svg';this.classList.add('es-respaldo')">
+        <figcaption>
+          <h3>Camionetas y SUV 4×4</h3>
+          <p>Suspensión reforzada, transmisión 4×4, frenos de disco grandes y diagnóstico de tracción.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="galeria__pieza">
+        <img src="https://images.unsplash.com/photo-1601467995997-ac1ae9a8fff4?auto=format&fit=crop&w=800&q=80"
+             alt="Camión furgón blanco de reparto" loading="lazy" decoding="async"
+             onerror="this.src='static/img/camion.svg';this.classList.add('es-respaldo')">
+        <figcaption>
+          <h3>Camiones ligeros y furgones</h3>
+          <p>Diésel, embragues reforzados, sistema de frenos neumático y mantenimiento de flotas.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="galeria__pieza">
+        <img src="https://images.unsplash.com/photo-1671040690726-b78261eff126?auto=format&fit=crop&w=800&q=80"
+             alt="Panel de herramientas ordenadas en la pared del taller" loading="lazy" decoding="async"
+             onerror="this.src='static/img/herramientas.svg';this.classList.add('es-respaldo')">
+        <figcaption>
+          <h3>Herramienta profesional</h3>
+          <p>Torquímetros calibrados, juegos de dados métricos y en pulgadas, extractores y prensas hidráulicas.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="galeria__pieza">
+        <img src="https://images.unsplash.com/photo-1723099971299-3789db53604c?auto=format&fit=crop&w=800&q=80"
+             alt="Vehículo levantado sobre el elevador del taller" loading="lazy" decoding="async"
+             onerror="this.src='static/img/taller.svg';this.classList.add('es-respaldo')">
+        <figcaption>
+          <h3>Tres bahías con elevador</h3>
+          <p>Elevadores de dos postes de 4 t, foso de inspección y zona techada de espera para el cliente.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="galeria__pieza">
+        <img src="https://images.unsplash.com/photo-1686966933735-305bd8fe0a77?auto=format&fit=crop&w=800&q=80"
+             alt="Vehículo cargado sobre una grúa de plataforma" loading="lazy" decoding="async"
+             onerror="this.src='static/img/grua.svg';this.classList.add('es-respaldo')">
+        <figcaption>
+          <h3>Grúa plataforma propia</h3>
+          <p>Auxilio 24/7 en Lima Norte. Si tu carro no arranca, va sobre plataforma sin arrastre.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="galeria__pieza">
+        <img src="https://images.unsplash.com/photo-1675034743372-672c3c3f8377?auto=format&fit=crop&w=800&q=80"
+             alt="Almacén de llantas y aros del taller" loading="lazy" decoding="async"
+             onerror="this.src='static/img/camioneta.svg';this.classList.add('es-respaldo')">
+        <figcaption>
+          <h3>Llantas, aros y balanceo</h3>
+          <p>Stock de medidas comunes, montaje, balanceo computarizado y reparación de aros doblados.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="galeria__pieza">
+        <img src="https://images.unsplash.com/photo-1593699199342-59b40e08f0ac?auto=format&fit=crop&w=800&q=80"
+             alt="Pistola neumática ajustando los pernos de una rueda" loading="lazy" decoding="async"
+             onerror="this.src='static/img/herramientas.svg';this.classList.add('es-respaldo')">
+        <figcaption>
+          <h3>Torque controlado</h3>
+          <p>Cada perno se ajusta al torque de fábrica. Nada se aprieta "a fuerza de brazo" en este taller.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ UBICACIÓN ══════════ -->
+<section class="seccion" id="ubicacion">
+  <div class="contenedor">
+    <header class="seccion__cabecera">
+      <span class="etiqueta">Ubicación</span>
+      <h2>Estamos en el Óvalo de Zapallal</h2>
+      <p class="seccion__bajada">
+        Av. Túpac Amaru, a media cuadra del Óvalo de Zapallal — Puente Piedra, Lima Norte.
+        Entrada por el carril de servicio, portón naranja. Estacionamiento propio para 8 unidades.
+      </p>
+    </header>
+
+    <div class="ubicacion__grid">
+      <div class="mapa">
+        <div class="mapa__pestanas" role="tablist" aria-label="Vista del mapa">
+          <button class="mapa__pestana activa" role="tab" aria-selected="true" data-mapa="mapa">Mapa</button>
+          <button class="mapa__pestana" role="tab" aria-selected="false" data-mapa="satelite">Satélite</button>
+          <button class="mapa__pestana" role="tab" aria-selected="false" data-mapa="ruta">Cómo llegar</button>
+        </div>
+        <div class="mapa__marco">
+          <iframe id="marcoMapa" title="Mapa del Óvalo de Zapallal, Puente Piedra"
+                  src="https://www.google.com/maps?q=Ovalo+Zapallal,+Puente+Piedra,+Lima,+Peru&hl=es&z=16&output=embed"
+                  loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+        <div class="mapa__pie">
+          <a class="btn btn--primario" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/dir/?api=1&destination=Ovalo+Zapallal,+Puente+Piedra,+Lima,+Peru">
+            Trazar ruta desde mi ubicación
+          </a>
+          <a class="btn btn--fantasma" target="_blank" rel="noopener"
+             href="https://waze.com/ul?q=Ovalo%20Zapallal%20Puente%20Piedra">Abrir en Waze</a>
+        </div>
+      </div>
+
+      <aside class="ubicacion__panel">
+        <div class="panel-tarjeta">
+          <h3>Referencias para llegar</h3>
+          <ul class="lista-check">
+            <li>Bajando del Óvalo por Túpac Amaru, sentido norte.</li>
+            <li>Al costado del grifo, frente al mercado de Zapallal.</li>
+            <li>Paradero "Zapallal / Óvalo" de todas las líneas de Lima Norte.</li>
+            <li>Portón naranja con el logo de Don Carlos.</li>
+          </ul>
+        </div>
+
+        <div class="panel-tarjeta">
+          <h3>Horario de atención</h3>
+          <ul class="horarios" id="listaHorarios"></ul>
+          <p class="nota nota--suelta">El auxilio mecánico opera las 24 horas, incluidos feriados.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ AUXILIO MECÁNICO ══════════ -->
+<section class="auxilio" id="auxilio">
+  <div class="contenedor auxilio__grid">
+    <div class="auxilio__texto">
+      <span class="etiqueta etiqueta--clara">Auxilio mecánico 24/7</span>
+      <h2>¿Te quedaste varado? Llámanos ahora.</h2>
+      <p>
+        Salimos con grúa plataforma y unidad de asistencia a todo Lima Norte: Puente Piedra, Ancón,
+        Carabayllo, Comas, Los Olivos y la Panamericana Norte hasta el km 45. Arranque con pasacorriente,
+        cambio de llanta, combustible de emergencia y remolque sin arrastre.
+      </p>
+      <div class="auxilio__acciones">
+        <a class="btn btn--auxilio btn--grande" href="tel:+51942118900">📞 Llamar al 942 118 900</a>
+        <a class="btn btn--claro btn--grande" target="_blank" rel="noopener"
+           href="https://wa.me/51942118900?text=Hola%20Don%20Carlos%2C%20necesito%20auxilio%20mec%C3%A1nico.%20Estoy%20en%3A%20">
+          Pedir auxilio por WhatsApp
+        </a>
+      </div>
+      <p class="auxilio__tiempo">Tiempo de llegada promedio en Lima Norte: <strong id="tiempoLlegada">32 min</strong></p>
+    </div>
+
+    <figure class="auxilio__arte">
+      <img src="https://images.unsplash.com/photo-1686966933735-305bd8fe0a77?auto=format&fit=crop&w=900&q=80"
+           alt="Auto siendo cargado en la grúa de plataforma de Don Carlos" loading="lazy" decoding="async"
+           onerror="this.src='static/img/grua.svg';this.classList.add('es-respaldo')">
+    </figure>
+  </div>
+</section>
+
+<!-- ══════════ CONSULTA ══════════ -->
+<section class="seccion" id="consulta">
+  <div class="contenedor">
+    <header class="seccion__cabecera">
+      <span class="etiqueta">Realiza tu consulta</span>
+      <h2>Cuéntanos qué le pasa a tu carro</h2>
+      <p class="seccion__bajada">
+        Te respondemos con un estimado el mismo día. Si marcaste servicios en la lista de precios,
+        ya están cargados abajo.
+      </p>
+    </header>
+
+    <div class="consulta__grid">
+      <form class="formulario" id="formConsulta" novalidate>
+        <div class="campo-fila">
+          <label class="campo">
+            <span>Nombre completo *</span>
+            <input type="text" name="nombre" required autocomplete="name" placeholder="Ej. Rosa Ttito">
+          </label>
+          <label class="campo">
+            <span>Celular / WhatsApp *</span>
+            <input type="tel" name="telefono" required autocomplete="tel" placeholder="9XX XXX XXX" inputmode="tel">
+          </label>
+        </div>
+
+        <div class="campo-fila">
+          <label class="campo">
+            <span>Correo electrónico</span>
+            <input type="email" name="correo" autocomplete="email" placeholder="tucorreo@ejemplo.com">
+          </label>
+          <label class="campo">
+            <span>Tipo de vehículo *</span>
+            <select name="tipo" id="tipoVehiculo" required>
+              <option value="">Selecciona…</option>
+              <option value="auto">Auto / hatchback</option>
+              <option value="camioneta">Camioneta / SUV</option>
+              <option value="pickup">Pick-up 4×4</option>
+              <option value="taxi">Taxi / colectivo</option>
+              <option value="van">Van / combi</option>
+              <option value="camion">Camión ligero / furgón</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="campo-fila">
+          <label class="campo">
+            <span>Marca y modelo</span>
+            <input type="text" name="modelo" placeholder="Ej. Toyota Yaris 2016">
+          </label>
+          <label class="campo">
+            <span>Kilometraje aproximado</span>
+            <input type="text" name="kilometraje" placeholder="Ej. 98 000 km" inputmode="numeric">
+          </label>
+        </div>
+
+        <fieldset class="campo campo--bloque">
+          <legend>Servicios que te interesan</legend>
+          <div class="chips-servicios" id="chipsServicios">
+            <p class="chips-vacio" id="chipsVacio">
+              Ninguno seleccionado todavía. Elígelos en la <a href="#precios">lista de precios</a> o descríbelos abajo.
+            </p>
+          </div>
+          <div class="estimado" id="estimado" hidden>
+            <span>Estimado referencial</span>
+            <strong id="estimadoMonto">S/ 0</strong>
+            <small id="estimadoNota">Solo mano de obra. Repuestos aparte.</small>
+          </div>
+        </fieldset>
+
+        <label class="campo">
+          <span>Describe la falla o el servicio que necesitas *</span>
+          <textarea name="mensaje" rows="5" required placeholder="Ej. Suena un golpeteo en la suspensión delantera al pasar rompemuelles y el timón vibra sobre los 70 km/h."></textarea>
+        </label>
+
+        <label class="campo campo--check">
+          <input type="checkbox" name="acepto" required>
+          <span>Acepto que Don Carlos use mis datos únicamente para responder esta consulta.</span>
+        </label>
+
+        <button class="btn btn--primario btn--grande btn--ancho" type="submit">Enviar consulta</button>
+        <p class="formulario__estado" id="estadoForm" role="status" aria-live="polite"></p>
+        <p class="nota">
+          También puedes enviarnos todo por WhatsApp: el botón de abajo arma el mensaje con lo que llenaste.
+        </p>
+        <button class="btn btn--whatsapp btn--ancho" type="button" id="btnWhatsappConsulta">Enviar por WhatsApp</button>
+      </form>
+
+      <aside class="consulta__aparte">
+        <div class="panel-tarjeta panel-tarjeta--oscura">
+          <h3>¿Prefieres venir directo?</h3>
+          <p>No necesitas cita para diagnóstico. Llega, deja el carro en la bahía libre y en 20 minutos te decimos qué tiene.</p>
+          <a class="btn btn--claro btn--ancho" href="#ubicacion">Ver cómo llegar</a>
+        </div>
+
+        <div class="panel-tarjeta">
+          <h3>Preguntas frecuentes</h3>
+          <details class="faq">
+            <summary>¿Trabajan con repuestos que yo traiga?</summary>
+            <p>Sí. En ese caso la garantía cubre solo la mano de obra, y te avisamos si la pieza no es la correcta antes de montarla.</p>
+          </details>
+          <details class="faq">
+            <summary>¿Atienden vehículos a GLP y GNV?</summary>
+            <p>Sí, incluida la revisión del kit de conversión y el reglaje del variador de avance.</p>
+          </details>
+          <details class="faq">
+            <summary>¿Emiten factura?</summary>
+            <p>Boleta y factura electrónica. Trabajamos con flotas de taxi y reparto con crédito a 15 días.</p>
+          </details>
+          <details class="faq">
+            <summary>¿Cuánto demora un mantenimiento completo?</summary>
+            <p>Entre 2 y 4 horas si hay stock de repuestos. Te avisamos por WhatsApp cuando esté listo.</p>
+          </details>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CONTACTO ══════════ -->
+<section class="seccion seccion--alterna" id="contacto">
+  <div class="contenedor">
+    <header class="seccion__cabecera">
+      <span class="etiqueta">Contáctanos</span>
+      <h2>Por donde te quede más cómodo</h2>
+    </header>
+
+    <div class="contacto__grid">
+      <a class="contacto__tarjeta" href="tel:+5115554820">
+        <span class="contacto__icono">📞</span>
+        <h3>Central telefónica</h3>
+        <strong>(01) 555-4820</strong>
+        <p>Lunes a sábado, 8:00 a 19:00</p>
+      </a>
+
+      <a class="contacto__tarjeta contacto__tarjeta--whatsapp" target="_blank" rel="noopener"
+         href="https://wa.me/51987654321?text=Hola%20Don%20Carlos%2C%20quisiera%20consultar%20por%20un%20servicio.">
+        <span class="contacto__icono">💬</span>
+        <h3>WhatsApp del taller</h3>
+        <strong>987 654 321</strong>
+        <p>Fotos, videos y cotizaciones al toque</p>
+      </a>
+
+      <a class="contacto__tarjeta contacto__tarjeta--auxilio" href="tel:+51942118900">
+        <span class="contacto__icono">🚨</span>
+        <h3>Auxilio mecánico 24/7</h3>
+        <strong>942 118 900</strong>
+        <p>Grúa y asistencia en toda Lima Norte</p>
+      </a>
+
+      <a class="contacto__tarjeta" href="mailto:contacto@doncarlos.com.pe">
+        <span class="contacto__icono">✉️</span>
+        <h3>Correo</h3>
+        <strong>contacto@doncarlos.com.pe</strong>
+        <p>Flotas, convenios y facturación</p>
+      </a>
+
+      <a class="contacto__tarjeta" href="#ubicacion">
+        <span class="contacto__icono">📍</span>
+        <h3>Dirección</h3>
+        <strong>Av. Túpac Amaru s/n</strong>
+        <p>Óvalo de Zapallal, Puente Piedra</p>
+      </a>
+
+      <div class="contacto__tarjeta contacto__tarjeta--redes">
+        <span class="contacto__icono">📣</span>
+        <h3>Síguenos</h3>
+        <strong>@tallerdoncarlos</strong>
+        <p>Facebook · Instagram · TikTok</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════ PIE ══════════ -->
+<footer class="pie">
+  <div class="contenedor pie__grid">
+    <div>
+      <a class="marca marca--pie" href="#inicio">
+        <img class="marca__logo" src="static/img/logo.svg" alt="">
+        <span class="marca__texto"><strong>Don Carlos</strong><small>Mecánica Automotriz</small></span>
+      </a>
+      <p class="pie__texto">
+        Taller multimarca en el Óvalo de Zapallal. Mecánica general, electricidad,
+        planchado y auxilio 24/7 para todo tipo de vehículo en el Perú.
+      </p>
+    </div>
+
+    <nav class="pie__enlaces" aria-label="Pie de página">
+      <h3>Navegación</h3>
+      <a href="#conocenos">Conócenos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#precios">Lista de precios</a>
+      <a href="#vehiculos">Vehículos</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#consulta">Realiza tu consulta</a>
+      <a href="#contacto">Contáctanos</a>
+    </nav>
+
+    <div class="pie__enlaces">
+      <h3>Contacto</h3>
+      <a href="tel:+5115554820">Central: (01) 555-4820</a>
+      <a href="tel:+51942118900">Auxilio 24/7: 942 118 900</a>
+      <a href="https://wa.me/51987654321" target="_blank" rel="noopener">WhatsApp: 987 654 321</a>
+      <a href="mailto:contacto@doncarlos.com.pe">contacto@doncarlos.com.pe</a>
+      <span>Av. Túpac Amaru s/n, Óvalo de Zapallal<br>Puente Piedra, Lima — Perú</span>
+    </div>
+  </div>
+
+  <div class="contenedor pie__legal">
+    <p>© <span id="anio">2026</span> Taller Don Carlos S.A.C. — Todos los derechos reservados.</p>
+    <p class="pie__ficticio">Sitio de demostración. Empresa, datos y números de contacto son ficticios.</p>
+  </div>
+</footer>
+
+<!-- ══════════ FLOTANTES ══════════ -->
+<div class="flotantes">
+  <a class="flotante flotante--auxilio" href="tel:+51942118900" aria-label="Llamar al auxilio mecánico 24 horas">
+    <span aria-hidden="true">🚨</span><span class="flotante__texto">Auxilio 24/7</span>
+  </a>
+  <a class="flotante flotante--whatsapp" target="_blank" rel="noopener"
+     href="https://wa.me/51987654321?text=Hola%20Don%20Carlos%2C%20quisiera%20consultar%20por%20un%20servicio."
+     aria-label="Escribir por WhatsApp">
+    <span aria-hidden="true">💬</span><span class="flotante__texto">WhatsApp</span>
+  </a>
+</div>
+
+<button class="ir-arriba" id="irArriba" aria-label="Volver arriba">↑</button>
+
+<script src="static/js/main.js"></script>
+</body>
+</html>

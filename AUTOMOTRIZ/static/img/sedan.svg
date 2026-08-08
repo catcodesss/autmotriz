@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Auto sedan de perfil">
+  <defs>
+    <linearGradient id="sedCarroceria" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="55%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </linearGradient>
+    <linearGradient id="sedVidrio" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <radialGradient id="sedPiso" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="320" cy="252" rx="270" ry="22" fill="url(#sedPiso)"/>
+
+  <!-- carroceria -->
+  <path d="M52 200c-8-4-12-14-11-26l3-30c1-13 10-23 23-26l72-16 58-45c12-9 26-14 41-14h94c17 0 33 6 46 18l44 41 96 18c20 4 34 20 36 40l2 20c1 12-8 22-20 22z"
+        fill="url(#sedCarroceria)"/>
+  <path d="M52 200c-8-4-12-14-11-26l3-30 545 12 2 20c1 12-8 22-20 22z" fill="#000" opacity=".14"/>
+
+  <!-- vidrios -->
+  <path d="M196 96l38-30c8-6 17-9 27-9h49v49z" fill="url(#sedVidrio)" opacity=".92"/>
+  <path d="M323 57h55c11 0 22 4 30 12l28 37H323z" fill="url(#sedVidrio)" opacity=".92"/>
+  <rect x="316" y="55" width="8" height="52" fill="#1c1917" opacity=".7"/>
+
+  <!-- manijas y linea lateral -->
+  <rect x="238" y="132" width="34" height="9" rx="4" fill="#1c1917" opacity=".55"/>
+  <rect x="352" y="132" width="34" height="9" rx="4" fill="#1c1917" opacity=".55"/>
+  <path d="M60 158h520" stroke="#fff" stroke-opacity=".25" stroke-width="4" fill="none"/>
+
+  <!-- luces -->
+  <path d="M556 132h34c8 0 14 6 14 14v10h-48z" fill="#fde68a"/>
+  <path d="M42 140h34v22H46c-6 0-10-5-9-11z" fill="#dc2626"/>
+
+  <!-- pasos de rueda -->
+  <path d="M118 200a58 58 0 0 1 116 0z" fill="#0c0a09"/>
+  <path d="M406 200a58 58 0 0 1 116 0z" fill="#0c0a09"/>
+
+  <!-- ruedas -->
+  <g>
+    <circle cx="176" cy="200" r="52" fill="#111"/>
+    <circle cx="176" cy="200" r="30" fill="#9ca3af"/>
+    <circle cx="176" cy="200" r="10" fill="#4b5563"/>
+    <g stroke="#4b5563" stroke-width="6">
+      <path d="M176 172v56M148 200h56M156 180l40 40M196 180l-40 40"/>
+    </g>
+  </g>
+  <g>
+    <circle cx="464" cy="200" r="52" fill="#111"/>
+    <circle cx="464" cy="200" r="30" fill="#9ca3af"/>
+    <circle cx="464" cy="200" r="10" fill="#4b5563"/>
+    <g stroke="#4b5563" stroke-width="6">
+      <path d="M464 172v56M436 200h56M444 180l40 40M484 180l-40 40"/>
+    </g>
+  </g>
+</svg>

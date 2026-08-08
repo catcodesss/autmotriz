@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Interior del taller con auto sobre elevador">
+  <defs>
+    <linearGradient id="talPared" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#27272a"/>
+      <stop offset="100%" stop-color="#18181b"/>
+    </linearGradient>
+    <linearGradient id="talPiso" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3f3f46"/>
+      <stop offset="100%" stop-color="#1c1917"/>
+    </linearGradient>
+    <linearGradient id="talLuz" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#fde68a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="talAuto" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="420" fill="url(#talPared)"/>
+  <rect y="300" width="640" height="120" fill="url(#talPiso)"/>
+
+  <!-- porton seccional al fondo -->
+  <rect x="376" y="96" width="232" height="204" rx="6" fill="#1f2937"/>
+  <g stroke="#111827" stroke-width="3" opacity=".8">
+    <path d="M376 130h232M376 164h232M376 198h232M376 232h232M376 266h232"/>
+  </g>
+
+  <!-- lamparas -->
+  <g>
+    <rect x="70" y="30" width="150" height="12" rx="6" fill="#a1a1aa"/>
+    <path d="M70 42h150l70 150H0z" fill="url(#talLuz)"/>
+    <rect x="380" y="30" width="150" height="12" rx="6" fill="#a1a1aa"/>
+    <path d="M380 42h150l70 150H310z" fill="url(#talLuz)"/>
+  </g>
+
+  <!-- panel de herramientas -->
+  <rect x="30" y="110" width="180" height="120" rx="8" fill="#111827"/>
+  <g stroke="#f97316" stroke-width="5" stroke-linecap="round" opacity=".9">
+    <path d="M56 140h44M56 166h68M56 192h30"/>
+  </g>
+  <g fill="#94a3b8">
+    <rect x="142" y="132" width="12" height="46" rx="6"/>
+    <rect x="166" y="132" width="12" height="60" rx="6"/>
+    <rect x="190" y="132" width="8" height="38" rx="4"/>
+  </g>
+
+  <!-- carro de herramientas -->
+  <rect x="30" y="240" width="120" height="80" rx="8" fill="#dc2626"/>
+  <g fill="#7f1d1d" opacity=".7">
+    <rect x="40" y="252" width="100" height="16" rx="4"/>
+    <rect x="40" y="276" width="100" height="16" rx="4"/>
+    <rect x="40" y="300" width="100" height="14" rx="4"/>
+  </g>
+  <circle cx="52" cy="328" r="9" fill="#111"/>
+  <circle cx="128" cy="328" r="9" fill="#111"/>
+
+  <!-- elevador de dos postes -->
+  <rect x="212" y="150" width="16" height="170" fill="#facc15"/>
+  <rect x="470" y="150" width="16" height="170" fill="#facc15"/>
+  <rect x="212" y="150" width="274" height="14" fill="#eab308"/>
+  <rect x="212" y="312" width="274" height="10" fill="#a16207"/>
+  <rect x="228" y="248" width="242" height="12" rx="4" fill="#71717a"/>
+
+  <!-- auto elevado -->
+  <g transform="translate(238 168) scale(0.36)">
+    <path d="M52 200c-8-4-12-14-11-26l3-30c1-13 10-23 23-26l72-16 58-45c12-9 26-14 41-14h94c17 0 33 6 46 18l44 41 96 18c20 4 34 20 36 40l2 20c1 12-8 22-20 22z" fill="url(#talAuto)"/>
+    <path d="M196 96l38-30c8-6 17-9 27-9h49v49z" fill="#0f172a" opacity=".65"/>
+    <path d="M323 57h55c11 0 22 4 30 12l28 37H323z" fill="#0f172a" opacity=".65"/>
+    <g fill="#111">
+      <circle cx="176" cy="196" r="48"/>
+      <circle cx="464" cy="196" r="48"/>
+    </g>
+    <g fill="#9ca3af">
+      <circle cx="176" cy="196" r="26"/>
+      <circle cx="464" cy="196" r="26"/>
+    </g>
+  </g>
+
+  <!-- mecanico (silueta) -->
+  <g fill="#0f172a">
+    <circle cx="546" cy="222" r="16"/>
+    <path d="M528 244h36c9 0 16 7 16 16v42h-68v-42c0-9 7-16 16-16z"/>
+    <rect x="522" y="302" width="20" height="20" rx="4"/>
+    <rect x="552" y="302" width="20" height="20" rx="4"/>
+  </g>
+  <rect x="574" y="252" width="46" height="9" rx="4" fill="#94a3b8" transform="rotate(-18 574 252)"/>
+
+  <!-- linea de seguridad del piso -->
+  <path d="M0 340h640" stroke="#facc15" stroke-width="6" stroke-dasharray="26 18" opacity=".7"/>
+</svg>

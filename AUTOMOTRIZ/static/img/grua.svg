@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Grua de auxilio mecanico">
+  <defs>
+    <linearGradient id="gruaCabina" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="60%" stop-color="#c2410c"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </linearGradient>
+    <radialGradient id="gruaPiso" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#000" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gruaBaliza" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#fde047" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="320" cy="256" rx="270" ry="20" fill="url(#gruaPiso)"/>
+
+  <!-- baliza -->
+  <circle cx="150" cy="52" r="42" fill="url(#gruaBaliza)"/>
+  <rect x="126" y="42" width="48" height="16" rx="8" fill="#facc15"/>
+
+  <!-- plataforma -->
+  <path d="M232 176h348c10 0 18 8 18 18v14H232z" fill="#3f3f46"/>
+  <path d="M244 176l58-58h258l-46 58z" fill="#52525b"/>
+  <g stroke="#27272a" stroke-width="3" opacity=".8">
+    <path d="M300 176l52-52M340 176l52-52M380 176l52-52M420 176l52-52M460 176l52-52M500 176l52-52"/>
+  </g>
+
+  <!-- brazo y cable -->
+  <path d="M226 118h40l-8 58h-40z" fill="#71717a"/>
+  <path d="M262 122l238-6" stroke="#facc15" stroke-width="7" fill="none"/>
+  <path d="M500 116v40" stroke="#a1a1aa" stroke-width="4" fill="none"/>
+  <path d="M492 156h18v14h-18z" fill="#a1a1aa"/>
+
+  <!-- cabina -->
+  <path d="M40 208c-9 0-16-8-16-17v-56c0-9 6-17 14-20l40-16 22-36c5-9 14-15 24-15h84v160z"
+        fill="url(#gruaCabina)"/>
+  <path d="M24 176h184v32H40c-9 0-16-8-16-17z" fill="#000" opacity=".18"/>
+  <path d="M92 100l20-30c4-6 11-10 18-10h56v50H96c-4 0-6-6-4-10z" fill="#e2e8f0" opacity=".9"/>
+  <rect x="56" y="122" width="32" height="26" rx="5" fill="#e2e8f0" opacity=".8"/>
+  <rect x="136" y="152" width="40" height="10" rx="5" fill="#1c1917" opacity=".5"/>
+  <path d="M26 140h30v24H32c-5 0-7-4-6-9z" fill="#fde68a"/>
+
+  <!-- franjas de seguridad -->
+  <g fill="#facc15">
+    <path d="M232 196l14-20h22l-14 20z"/>
+    <path d="M272 196l14-20h22l-14 20z"/>
+    <path d="M312 196l14-20h22l-14 20z"/>
+    <path d="M352 196l14-20h22l-14 20z"/>
+    <path d="M392 196l14-20h22l-14 20z"/>
+    <path d="M432 196l14-20h22l-14 20z"/>
+    <path d="M472 196l14-20h22l-14 20z"/>
+    <path d="M512 196l14-20h22l-14 20z"/>
+    <path d="M552 196l14-20h22l-14 20z"/>
+  </g>
+
+  <!-- ruedas -->
+  <path d="M76 208a50 50 0 0 1 100 0z" fill="#0c0a09"/>
+  <path d="M380 208a50 50 0 0 1 100 0z" fill="#0c0a09"/>
+  <path d="M474 208a50 50 0 0 1 100 0z" fill="#0c0a09"/>
+  <g fill="#111">
+    <circle cx="126" cy="208" r="46"/>
+    <circle cx="430" cy="208" r="46"/>
+    <circle cx="524" cy="208" r="46"/>
+  </g>
+  <g fill="#d4d4d8">
+    <circle cx="126" cy="208" r="23"/>
+    <circle cx="430" cy="208" r="23"/>
+    <circle cx="524" cy="208" r="23"/>
+  </g>
+  <g fill="#52525b">
+    <circle cx="126" cy="208" r="8"/>
+    <circle cx="430" cy="208" r="8"/>
+    <circle cx="524" cy="208" r="8"/>
+  </g>
+</svg>
